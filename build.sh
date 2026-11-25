@@ -4,6 +4,8 @@
 #   /natcat/      -> Property NatCat Pricing
 #   /contingency/ -> Contingency Weather
 #   /converter/   -> EDM & CEDE Converter
+# CERA 3D Hazard Modelling is its own Netlify site (its map data is too large for
+# this repository); the shell embeds it from VITE_URL_HAZARD3D.
 set -euo pipefail
 
 rm -rf public && mkdir -p public
@@ -14,6 +16,7 @@ echo "── Shell ──"
      VITE_URL_NATCAT=/natcat/ \
      VITE_URL_CONTINGENCY=/contingency/ \
      VITE_URL_EDMCEDE=/converter/ \
+     VITE_URL_HAZARD3D=https://cera-3d-hazard-modelling.netlify.app/ \
      npm run build )
 cp -r shell/dist/. public/
 

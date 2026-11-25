@@ -93,3 +93,12 @@ export const IconLock = (p: { size?: number }) => (
     <path d="M7 11V7a5 5 0 0 1 10 0v4" />
   </Icon>
 )
+
+// 3D Hazard Modelling — globe
+export const IconGlobe = (p: { size?: number }) => (
+  <Icon size={p.size}>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M3 12h18" />
+    <path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18Z" />
+  </Icon>
+)

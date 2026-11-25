@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { IconPricing, IconWeather, IconConvert, IconExposure } from './icons'
+import { IconPricing, IconWeather, IconConvert, IconExposure, IconGlobe } from './icons'
 
 export type SandboxApp = {
   id: string
@@ -57,5 +57,15 @@ export const APPS: SandboxApp[] = [
       'Find where insured value concentrates. Set a search radius and reveal the geographic clusters driving accumulation across the portfolio.',
     icon: <IconExposure />,
     url: env.VITE_URL_EXPOSURE ?? '',
+  },
+  {
+    id: 'hazard3d',
+    label: '3D Hazard Modelling',
+    title: 'CERA® 3D Hazard Modelling',
+    number: '05',
+    tagline:
+      'See a US schedule on the map with FEMA flood zones, FLARE fire protection and the US Predictive Crime Score, open any location in 3D and download its risk report.',
+    icon: <IconGlobe />,
+    url: env.VITE_URL_HAZARD3D ?? 'http://localhost:5185',
   },
 ]
