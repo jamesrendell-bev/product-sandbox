@@ -16,7 +16,7 @@ echo "── Shell ──"
      VITE_URL_NATCAT=/natcat/ \
      VITE_URL_CONTINGENCY=/contingency/ \
      VITE_URL_EDMCEDE=/converter/ \
-     VITE_URL_HAZARD3D=https://cera-3d-hazard-modelling.netlify.app/ \
+     VITE_URL_HAZARD3D=https://femaflood-birdseyeview.netlify.app/ \
      npm run build )
 cp -r shell/dist/. public/
 
